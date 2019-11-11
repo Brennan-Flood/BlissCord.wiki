@@ -1,4 +1,4 @@
 Component Structure:
   * `Root`
     * `App`
-      *(main component) 
+      * (main component) 
