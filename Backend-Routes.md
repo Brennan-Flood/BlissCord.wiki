@@ -23,5 +23,5 @@
  ### friendships
   * `GET /api/friendships/:id` - shows all friendships for a user
   * `POST /api/friendships` - send a friend request
-  * `DELETE /api/friendships/:id - remove a friend
+  * `DELETE /api/friendships/:id` - remove a friend
 
