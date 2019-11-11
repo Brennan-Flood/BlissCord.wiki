@@ -27,7 +27,7 @@ The following routes will pertain to the main component ('root')
   * `/friends/:userId`
     * `FriendsIndex`
       * `FriendsIndexItem`
-    * `FriendRequestForm
+    * `FriendRequestForm`
   
  
  
