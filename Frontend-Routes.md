@@ -3,6 +3,7 @@ Component Structure:
     * `App`
       * (main component)
       * `Footer` (user info)
+***
 The following routes will pertain to the main component ('root')
   * `/`
     * `Splash`
