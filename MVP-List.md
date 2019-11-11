@@ -18,7 +18,7 @@
  * users can post in channel live-chats with several other users potentially participating at once
 
 ***
-##Other Requirements
+## Other Requirements
  * Hosting on Heroku 
  * A Production Readme 
  
