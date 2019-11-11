@@ -11,7 +11,7 @@
   * `DELETE /api/session` - log out
  ### servers
   * `GET /api/servers` - returns all servers the user belongs to
-  * `GET /api/servers/:id - returns a specified server
+  * `GET /api/servers/:id` - returns a specified server
   * `POST /api/servers` - create a new server
   * `PATCH /api/servers/:id` -edit a server you are an admin of
   * `DELETE /api/servers/:id` - delete a server you are an admin of
