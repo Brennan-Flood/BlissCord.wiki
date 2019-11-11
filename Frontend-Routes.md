@@ -12,7 +12,7 @@ The following routes will pertain to the main component ('root')
     * `SessionForm`
   * `/explore`
     * `ServerIndex`
-  * `/servers/:id`
+  * `/servers/:serverId`
     * `ServerShow`
     * `ChannelIndex`
       * `ChannelIndexItem`
@@ -20,7 +20,7 @@ The following routes will pertain to the main component ('root')
     * `ServerForm`
   * `/servers/:serverId/edit`
     * `ServerForm`
-  * `/servers/:serverId/channels/:id`
+  * `/servers/:serverId/channels/:channelId`
     * `ChannelShow
   * `/servers/:serverId/channels/new`
     * `ChannelForm`
