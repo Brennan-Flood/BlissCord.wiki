@@ -1,13 +1,20 @@
 # MVP List
 ## 1. New Account Creation, Login, & Guest/Demo Login
+ * users can set a profile pictures and status
+ * users can set a status
 ## 2. Servers
- * Logged in users can create servers
- * users can view/join servers
+ * logged in users can create servers
+ * users can view/join/leave servers
  * admins of servers can edit their servers
+ * admins can delete their own servers
+ * admins can update their own servers
+ * admins can ban other users from their servers
 ## 3. Channels
- * Logged in users can create channels within servers that they are admins of
+ * logged in users can create channels within servers that they are admins of
  * users can view channels of servers that they are members of
  * admins of channels can edit servers they own
+ * admins can delete their own channels
+ * admins can update their own channels
 ## 4. Friendships & Live-Chat
  * users can send friend requests to other users
  * users can start live-chats with users they are friends with
