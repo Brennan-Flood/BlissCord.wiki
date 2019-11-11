@@ -42,6 +42,14 @@
 * index on name
 * admin_id references users
 * server_id references servers
+### **Server Memberships**
+| Column Name | Data Type | Details                       |
+|-------------|-----------|-------------------------------|
+| id          | integer   | not null, unique, primary key |
+| server_id   | integer   | not null, foreign key, indexed|
+| user_id     | integer   | not null, foreign key, indexed|
+* user has many server_memberships
+* server has many user_memberships through server memberships
 
 ### **Friendships**
 ***
