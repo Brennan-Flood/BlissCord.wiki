@@ -1,4 +1,4 @@
-<pre><code>
+```javascript
 {
   entities:
     servers: {
@@ -36,4 +36,4 @@
       }
     }
 }
-</code></pre>
+```
