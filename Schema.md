@@ -50,6 +50,7 @@
 | id               | integer   | not null, unique, primary key  |
 | first_friend_id  | integer   | not null, foreign key, indexed |
 | second_friend_id | integer   | not null, foreign key, indexed 
+| accepted         | boolean   | default: false
 
 * first_friend_id references users
 * second_friend_id references users
