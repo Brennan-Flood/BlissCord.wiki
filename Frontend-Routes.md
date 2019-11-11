@@ -15,7 +15,7 @@ The following routes will pertain to the main component ('root')
   * `/servers/:id`
     * `ServerShow`
     * `ChannelIndex`
-      * `ChannelLink`
+      * `ChannelIndexItem`
   * `/servers/new`
     * `ServerForm`
   * `/servers/:serverId/edit`
@@ -23,6 +23,11 @@ The following routes will pertain to the main component ('root')
   * `/servers/:serverId/channels/:id`
     * `ChannelShow
   * `/servers/:serverId/channels/new`
-    * `ChannelForm
+    * `ChannelForm`
+  * `/friends/:userId`
+    * `FriendsIndex`
+      * `FriendsIndexItem`
+    * `FriendRequestForm
+  
  
  
