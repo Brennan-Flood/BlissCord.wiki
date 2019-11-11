@@ -42,6 +42,7 @@
 * index on name
 * admin_id references users
 * server_id references servers
+***
 ### **Server Memberships**
 | Column Name | Data Type | Details                       |
 |-------------|-----------|-------------------------------|
