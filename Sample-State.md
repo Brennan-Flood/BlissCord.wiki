@@ -1,6 +1,6 @@
 ```javascript
 {
-  entities:
+  entities: {
     servers: {
       1: { 
         id: 1
@@ -35,5 +35,13 @@
       admin_id: 1,
       }
     }
+  },
+  session: {
+    currentUserId: 2
+  }
+  errors:  {
+    login: ["Invalid credentials"],
+    serverForm: ["Server name cannot be blank"]
+  }
 }
 ```
