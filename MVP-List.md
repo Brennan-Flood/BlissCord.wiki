@@ -1,7 +1,7 @@
 # MVP List
 DiscordClone will be a text-based clone of the application _Discord_. In DiscordClone, signed-up users will be able to create servers, create channels for group-chatting within those servers, add friends, and live-chat with those friends that they have added.
 ***
-## 1. New Account Creation, Login, & Guest/Demo Login (Mon, Nov 11, 2019)
+## 1. New Account Creation, Login, & Guest/Demo Login (11/11/19)
  * users can set a profile pictures and status
  * users can set a status
 ## 2. Servers (Wed, Nov 13, 2019)
