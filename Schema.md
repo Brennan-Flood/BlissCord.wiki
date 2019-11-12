@@ -13,16 +13,16 @@
 |`created_at`     | datetime  | not null                  |
 |`updated_at`     | datetime  | not null                  |
 
-* index on username, unique: true
-* index on email, unique: true
-* index on session_token, unique: true
-* user has_many server_memberships
-* user has_many servers through server_memberships
-* user has_many friendships
-* user has_many friends through friendships
-* user has_many servers (admin_id)
-* user has_many direct_chats through friendships
-* user has_many channels (admin_id)
+* index on `username`, unique: true
+* index on `email`, unique: true
+* index on `session_token`, unique: true
+* `user` has_many `server_memberships`
+* `user` has_many `servers` through `server_memberships`
+* `user` has_many `friendships`
+* `user` has_many `friends` through `friendships`
+* `user` has_many `servers` (`admin_id`)
+* `user` has_many `direct_chats` through `friendships`
+* `user` has_many `channels` (`admin_id`)
 ### `servers`
 ***
 | Column Name | Data Type | Details                        |
@@ -34,10 +34,10 @@
 |`updated_at` | datetime  | not null                       |
 
 
-* index on name
-* index on admin_id
-* admin_id references users
-* server has many server_memberships
+* index on `name`
+* index on `admin_id`
+* `admin_id` references `users`
+* `server` has_many `server_memberships`
 
 
 ### `channels`
@@ -52,9 +52,9 @@
 |`created_at` | datetime  | not null                      |
 |`updated_at` | datetime  | not null                      |
 
-* index on name
-* admin_id references users
-* server_id references servers
+* index on `name`
+* `admin_id` references `users`
+* `server_id` references `servers`
 ***
 ### `server_memberships`
 | Column Name | Data Type | Details                       |
@@ -64,7 +64,10 @@
 |`user_id`    | integer   | not null, foreign key, indexed|
 |`created_at` | datetime  | not null                      |
 |`updated_at  | datetime  | not null                      |
-
+* index on `user_id`
+* index on `server_id`
+* `user_id` references `users`
+* `server_id` references `servers`
 ### `friendships`
 ***
 | Column Name      | Data Type | Details                        |
@@ -75,9 +78,9 @@
 |`accepted`        | boolean   | default: false                |
 |`created_at`      | datetime  | not null                      |
 |`updated_at`      | datetime  | not null                      |
-* first_friend_id references users
-* second_friend_id references users
-* has one direct_chat
+* `first_friend_id` references `users`
+* `second_friend_id` references `users`
+* `friendship` has_one `direct_chat`
 
 ### `direct_chats`
 ***
@@ -87,5 +90,5 @@
 |`friendship_id`| integer   | not null, foreign key, indexed |
 |`created_at`   | datetime  | not null                       |
 |`updated_at`   | datetime  | not null                       |
-* friendship_id references friendships
-* index on friendship_id
+* `friendship_id` references `friendships`
+* index on `friendship_id`
