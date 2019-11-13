@@ -17,7 +17,7 @@ DiscordClone will be a text-based clone of the application _Discord_. In Discord
  * admins of channels can edit servers they own
  * admins can delete their own channels
  * admins can update their own channels
-## 4. Friendships & Live-Chat (14/11/19)
+## 4. Friendships & Live-Chat (19/11/19)
  * users can send friend requests to other users
  * users can start live-chats with users they are friends with
  * users can invite their friends to servers that they belong to 
