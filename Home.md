@@ -1,6 +1,6 @@
 ### Welcome to the DiscordClone wiki!
 ## Live Page
- [Placeholder](github.com)
+ [LIVE PAGE](https://discord-clone-1.herokuapp.com/#/)
 ## Wiki Nav 
   * [Backend Routes](https://github.com/Brennan-Flood/DiscordClone/wiki/Backend-Routes)
   * [Frontend Routes](https://github.com/Brennan-Flood/DiscordClone/wiki/Frontend-Routes)
